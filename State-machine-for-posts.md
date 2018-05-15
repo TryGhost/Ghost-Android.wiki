@@ -1,4 +1,6 @@
-Posts move through various **states** based on **user actions**. Each *user action* may move a post from its **current state** to one of several possible **next states**, depending on the action. Since Quill uses an offline-first data model:
+This page documents the sync algorithm used to enable offline operations.
+
+Posts move through various **states** based on **user actions**. Each *user action* may move a post from its **current state** to one of several possible **next states**, depending on the action.
 
 - **Current state** = current post status + current pending actions
 - **Next state** = next post status + next pending actions
