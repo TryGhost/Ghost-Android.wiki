@@ -26,4 +26,4 @@ Here is what we get from the Ghost server:
 - Fetch all posts
 - Fetch a page of posts, defined by a tuple of (page num, limit)
 - Order posts using arbitrary fields before pagination
-- Filter the fields included in the response. This is useful because we can cache post contents separately from the list of posts, and the latter can fetch only post ids + updated_at timestamps (to determine ordering and freshness of content respectively), with a GET request to the following URL: `/ghost/api/v0.1/posts/?fields=id,updated_at&...`
+- Filter the fields included in the response. This is useful because we can [cache post contents separately from the list of posts](https://medium.freecodecamp.org/how-to-implement-cacheable-pagination-of-frequently-changing-content-c8ddc8269e81), and for the latter fetch only post ids + updated_at timestamps (to determine ordering and freshness of content respectively), with a GET request to the following URL: `/ghost/api/v0.1/posts/?fields=id,updated_at&...`
